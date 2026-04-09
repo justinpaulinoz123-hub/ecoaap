@@ -1,0 +1,148 @@
+body {
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  background: linear-gradient(to bottom, #d4fcd4, #ffffff);
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Fondo con hojas animadas */
+body::before {
+  content: "🍃 🍃 🍃 🍃 🍃 🍃 🍃 🍃";
+  position: fixed;
+  top: 0;
+  width: 200%;
+  font-size: 30px;
+  opacity: 0.1;
+  animation: floatLeaves 20s linear infinite;
+}
+
+@keyframes floatLeaves {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+h1 {
+  color: #2e7d32;
+  margin-top: 20px;
+  text-shadow: 1px 1px 3px #a5d6a7;
+}
+
+.menu {
+  margin: 20px;
+}
+
+.menu button {
+  margin: 5px;
+  padding: 15px 25px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  background: #43a047;
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.menu button:hover {
+  background: #66bb6a;
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.section {
+  display: none;
+  margin: 20px auto;
+  max-width: 400px;
+  transition: all 0.3s ease;
+}
+
+.section.active {
+  display: block;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 15px 30px rgba(0,0,0,0.2);
+}
+
+button {
+  margin: 10px 0;
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  background: #43a047;
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #66bb6a;
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+input {
+  padding: 12px;
+  width: 80%;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: 2px solid #a5d6a7;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #43a047;
+  transform: scale(1.02);
+}.qr {
+  margin-top: 10px;
+}
+
+.qr img {
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Toast */
+#toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #2e7d32;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 20px;
+  opacity: 0;
+  transition: 0.5s;
+}
+
+#toast.show {
+  opacity: 1;
+}
+
+/* Medallas */
+.gold { color: gold; }
+.silver { color: silver; }
+.bronze { color: #cd7f32; }

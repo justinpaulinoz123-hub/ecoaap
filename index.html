@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reciclae ♻️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🌿 Reciclae</h1>
+
+  <!-- QR -->
+  <div class="qr">
+    <p>📱 Escanea para usar la app</p>
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://TU-LINK-AQUI.com">
+  </div>
+
+  <!-- Menú -->
+  <div class="menu">
+    <button onclick="showSection('perfil')">👤 Perfiles</button>
+    <button onclick="showSection('reciclar')">♻️ Reciclar</button>
+    <button onclick="showSection('banco')">💰 Mi saldo</button>
+    <button onclick="showSection('ranking')">🏆 Ranking</button>
+  </div>
+
+  <!-- Secciones -->
+  <div id="perfil" class="section"></div>
+  <div id="reciclar" class="section"></div>
+  <div id="banco" class="section"></div>
+  <div id="ranking" class="section"></div>
+
+  <!-- Notificación -->
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
